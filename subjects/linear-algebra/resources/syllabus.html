@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear Algebra · Mathverse</title>
+<style>:root{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f4ee;color:#233d39}*{box-sizing:border-box}body{margin:0}header{display:flex;gap:25px;justify-content:space-between;border-bottom:1px solid #d9e1d6;padding:25px max(25px,calc((100vw - 1000px)/2));font-size:12px}a{color:#176951}main{max-width:1000px;margin:50px auto;padding:0 25px 60px}.eyebrow{font-size:10px;letter-spacing:2px;color:#176951}h1{font:46px/1.1 Georgia,serif;margin:16px 0 20px}.intro{font-size:15px;line-height:1.85;max-width:750px;color:#687b73}.download{display:inline-block;margin:5px 0 32px;font-size:12px}details{background:#fcfcf8;border:1px solid #d9e1d6;border-radius:9px;margin:14px 0;padding:20px}summary{cursor:pointer;font:23px/1.3 Georgia,serif}details details summary{font-size:20px}p{line-height:1.9;font-size:13px;color:#687b73}h3{font-size:16px;margin-top:25px}h4{font-size:13px;margin-top:22px}.book-subsection{margin-left:20px;border-left:2px solid #dde6d7;padding-left:18px}a:focus-visible,summary:focus-visible{outline:2px solid #176951;outline-offset:5px}@media(max-width:600px){main{margin-top:30px;padding:0 18px 40px}h1{font-size:35px}details{padding:14px}summary{font-size:20px}header{padding:20px 18px}.book-subsection{margin-left:5px;padding-left:12px}}
+
+body{background:#f8faf6}header{flex-wrap:wrap}header:empty{display:none}
+h2,h3{font-family:Georgia,serif;font-weight:400}h2{font-size:27px;margin:1.7em 0 .5em}
+h3{font-size:21px}h4{font-size:17px}h5{font-size:15px}h6{font-size:14px;font-weight:400;margin:.55rem 0 .55rem 1.2rem}
+p,li,td,th{font-size:15px;color:#304d45;line-height:1.7}li{margin:.4em 0}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #d9e1d6;padding:12px;vertical-align:top}th{background:#eaf1e9}footer{border-top:1px solid #d9e1d6;margin-top:50px;padding-top:20px;color:#506962;font-size:13px}
+@media(max-width:640px){th,td{font-size:13px;overflow-wrap:anywhere;padding:8px 5px}h1{overflow-wrap:anywhere}}
+@media print{header{display:none}tr,li{break-inside:avoid}h2,h3,h4,h5{break-after:avoid}main{padding:0;margin:0}}</style></head>
+<body><header></header>
+<main><div class="eyebrow">MATHVERSE · GRADUATE SYLLABUS</div><h1>Linear Algebra</h1>
+<h2 id="audience-and-prerequisites">Audience and prerequisites</h2>
+<p>Proof-based undergraduate linear algebra, polynomial algebra, and basic abstract algebra.</p>
+<h2 id="learning-outcomes">Learning outcomes</h2>
+<p>By the end of the course, a student should be able to</p>
+<ul>
+<li>state the central definitions and explain the role of their hypotheses;</li>
+<li>prove and apply the core theorems in the syllabus, identifying which results are imported;</li>
+<li>construct examples and counterexamples that test the scope of a claim;</li>
+<li>connect the subject to at least one neighboring area without treating an analogy as a proof.</li>
+</ul>
+<h2 id="chapter-sequence">Chapter sequence</h2>
+<ol type="1">
+<li><strong>Vector spaces and operators.</strong> Invariant subspaces, quotient spaces, duality, and operator representation.</li>
+<li><strong>Polynomial methods.</strong> Minimal and characteristic polynomials, Cayley–Hamilton, and primary decomposition.</li>
+<li><strong>Canonical forms.</strong> Rational canonical form, Jordan form, and invariant factors.</li>
+<li><strong>Modules over a PID.</strong> Linear operators as module actions and the structure theorem for finitely generated modules.</li>
+<li><strong>Bilinear and quadratic forms.</strong> Orthogonality, congruence, classification over selected fields, and Witt ideas.</li>
+<li><strong>Inner-product spaces.</strong> Adjoints, normal operators, orthogonal and unitary diagonalization.</li>
+<li><strong>Spectral theory in finite dimensions.</strong> Real symmetric and complex Hermitian operators, Rayleigh quotients, and variational characterization.</li>
+<li><strong>Tensor and exterior algebra.</strong> Tensor products, symmetric and exterior powers, determinants, and multilinear forms.</li>
+<li><strong>Matrix analysis.</strong> Positive operators, singular values, polar decomposition, and matrix inequalities.</li>
+<li><strong>Numerical and perturbation viewpoints.</strong> Conditioning, eigenvalue perturbation, and stable factorizations.</li>
+<li><strong>Applications.</strong> Least squares, differential equations, graph spectra, and quantum-mechanical observables.</li>
+<li><strong>Optional advanced modules.</strong> Infinite-dimensional operators, representation connections, or algebraic K-theory motivation.</li>
+</ol>
+<h2 id="detailed-table-of-contents">Detailed Table of Contents</h2>
+<h3 id="part-i--foundations-and-core-language">Part I — Foundations and Core Language</h3>
+<h4 id="chapter-1-vector-spaces-and-linear-maps">Chapter 1. Vector spaces and linear maps</h4>
+<h5 id="11-subspaces-and-quotients">1.1 Subspaces and quotients</h5>
+<h6 id="111-span-independence-dimension">1.1.1 Span, independence, dimension</h6>
+<h6 id="112-quotient-spaces">1.1.2 Quotient spaces</h6>
+<h6 id="113-rank-nullity">1.1.3 Rank-nullity</h6>
+<h5 id="12-duality">1.2 Duality</h5>
+<h6 id="121-dual-spaces">1.2.1 Dual spaces</h6>
+<h6 id="122-annihilators">1.2.2 Annihilators</h6>
+<h6 id="123-transpose-and-dual-maps">1.2.3 Transpose and dual maps</h6>
+<h4 id="chapter-2-polynomial-structure-of-operators">Chapter 2. Polynomial structure of operators</h4>
+<h5 id="21-invariant-subspaces">2.1 Invariant subspaces</h5>
+<h6 id="211-cyclic-vectors">2.1.1 Cyclic vectors</h6>
+<h6 id="212-annihilators">2.1.2 Annihilators</h6>
+<h6 id="213-invariant-factors">2.1.3 Invariant factors</h6>
+<h5 id="22-minimal-and-characteristic-polynomials">2.2 Minimal and characteristic polynomials</h5>
+<h6 id="221-cayleyhamilton">2.2.1 Cayley–Hamilton</h6>
+<h6 id="222-polynomial-functional-calculus">2.2.2 Polynomial functional calculus</h6>
+<h6 id="223-primary-decomposition">2.2.3 Primary decomposition</h6>
+<h4 id="chapter-3-canonical-forms">Chapter 3. Canonical forms</h4>
+<h5 id="31-rational-canonical-form">3.1 Rational canonical form</h5>
+<h6 id="311-companion-matrices">3.1.1 Companion matrices</h6>
+<h6 id="312-invariant-factors">3.1.2 Invariant factors</h6>
+<h6 id="313-similarity-classification">3.1.3 Similarity classification</h6>
+<h5 id="32-jordan-form">3.2 Jordan form</h5>
+<h6 id="321-generalized-eigenspaces">3.2.1 Generalized eigenspaces</h6>
+<h6 id="322-nilpotent-operators">3.2.2 Nilpotent operators</h6>
+<h6 id="323-algebraic-multiplicities">3.2.3 Algebraic multiplicities</h6>
+<h3 id="part-ii--central-theory-and-techniques">Part II — Central Theory and Techniques</h3>
+<h4 id="chapter-4-modules-over-principal-ideal-domains">Chapter 4. Modules over principal ideal domains</h4>
+<h5 id="41-module-actions">4.1 Module actions</h5>
+<h6 id="411-linear-operators-as-fx-modules">4.1.1 Linear operators as F[x]-modules</h6>
+<h6 id="412-submodules">4.1.2 Submodules</h6>
+<h6 id="413-cyclic-decomposition">4.1.3 Cyclic decomposition</h6>
+<h5 id="42-structure-theorem">4.2 Structure theorem</h5>
+<h6 id="421-finitely-generated-modules">4.2.1 Finitely generated modules</h6>
+<h6 id="422-invariant-factor-form">4.2.2 Invariant-factor form</h6>
+<h6 id="423-classification-applications">4.2.3 Classification applications</h6>
+<h4 id="chapter-5-bilinear-and-quadratic-forms">Chapter 5. Bilinear and quadratic forms</h4>
+<h5 id="51-bilinear-forms">5.1 Bilinear forms</h5>
+<h6 id="511-matrices-and-congruence">5.1.1 Matrices and congruence</h6>
+<h6 id="512-orthogonality">5.1.2 Orthogonality</h6>
+<h6 id="513-nondegeneracy">5.1.3 Nondegeneracy</h6>
+<h5 id="52-quadratic-forms">5.2 Quadratic forms</h5>
+<h6 id="521-classification-over-r-and-c">5.2.1 Classification over R and C</h6>
+<h6 id="522-signature">5.2.2 Signature</h6>
+<h6 id="523-witt-decomposition-motivation">5.2.3 Witt decomposition motivation</h6>
+<h4 id="chapter-6-inner-product-spaces-and-spectral-theory">Chapter 6. Inner-product spaces and spectral theory</h4>
+<h5 id="61-adjoints">6.1 Adjoints</h5>
+<h6 id="611-orthogonal-complements">6.1.1 Orthogonal complements</h6>
+<h6 id="612-adjoint-operators">6.1.2 Adjoint operators</h6>
+<h6 id="613-normality">6.1.3 Normality</h6>
+<h5 id="62-spectral-theorems">6.2 Spectral theorems</h5>
+<h6 id="621-real-symmetric-and-hermitian-matrices">6.2.1 Real symmetric and Hermitian matrices</h6>
+<h6 id="622-unitary-diagonalization">6.2.2 Unitary diagonalization</h6>
+<h6 id="623-variational-principles">6.2.3 Variational principles</h6>
+<h4 id="chapter-7-tensor-and-exterior-algebra">Chapter 7. Tensor and exterior algebra</h4>
+<h5 id="71-tensor-products">7.1 Tensor products</h5>
+<h6 id="711-universal-property">7.1.1 Universal property</h6>
+<h6 id="712-bases">7.1.2 Bases</h6>
+<h6 id="713-tensor-maps">7.1.3 Tensor maps</h6>
+<h5 id="72-exterior-and-symmetric-powers">7.2 Exterior and symmetric powers</h5>
+<h6 id="721-alternating-forms">7.2.1 Alternating forms</h6>
+<h6 id="722-determinants">7.2.2 Determinants</h6>
+<h6 id="723-multilinear-constructions">7.2.3 Multilinear constructions</h6>
+<h4 id="chapter-8-matrix-analysis">Chapter 8. Matrix analysis</h4>
+<h5 id="81-positive-matrices">8.1 Positive matrices</h5>
+<h6 id="811-positive-semidefinite-order">8.1.1 Positive semidefinite order</h6>
+<h6 id="812-square-roots">8.1.2 Square roots</h6>
+<h6 id="813-cholesky-factorization">8.1.3 Cholesky factorization</h6>
+<h5 id="82-singular-values">8.2 Singular values</h5>
+<h6 id="821-svd">8.2.1 SVD</h6>
+<h6 id="822-polar-decomposition">8.2.2 Polar decomposition</h6>
+<h6 id="823-low-rank-approximation">8.2.3 Low-rank approximation</h6>
+<h3 id="part-iii--further-theory-and-applications">Part III — Further Theory and Applications</h3>
+<h4 id="chapter-9-perturbation-and-numerical-structure">Chapter 9. Perturbation and numerical structure</h4>
+<h5 id="91-eigenvalue-sensitivity">9.1 Eigenvalue sensitivity</h5>
+<h6 id="911-rayleigh-quotient">9.1.1 Rayleigh quotient</h6>
+<h6 id="912-perturbation-bounds">9.1.2 Perturbation bounds</h6>
+<h6 id="913-conditioning">9.1.3 Conditioning</h6>
+<h5 id="92-stable-computation">9.2 Stable computation</h5>
+<h6 id="921-qr-and-related-factorizations">9.2.1 QR and related factorizations</h6>
+<h6 id="922-backward-error">9.2.2 Backward error</h6>
+<h6 id="923-iterative-methods">9.2.3 Iterative methods</h6>
+<h4 id="chapter-10-applications-and-synthesis">Chapter 10. Applications and synthesis</h4>
+<h5 id="101-least-squares-and-inverse-problems">10.1 Least squares and inverse problems</h5>
+<h6 id="1011-normal-equations">10.1.1 Normal equations</h6>
+<h6 id="1012-pseudoinverse">10.1.2 Pseudoinverse</h6>
+<h6 id="1013-regularization">10.1.3 Regularization</h6>
+<h5 id="102-spectral-applications">10.2 Spectral applications</h5>
+<h6 id="1021-graphs">10.2.1 Graphs</h6>
+<h6 id="1022-differential-equations">10.2.2 Differential equations</h6>
+<h6 id="1023-quantum-observables-and-state-spaces">10.2.3 Quantum observables and state spaces</h6>
+<h2 id="suggested-starting-references">Suggested starting references</h2>
+<ul>
+<li>Roman, Advanced Linear Algebra</li>
+<li>Hoffman and Kunze, Linear Algebra</li>
+<li>Horn and Johnson, Matrix Analysis</li>
+</ul>
+
+<footer>Mathverse research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</footer>
+</main></body></html>

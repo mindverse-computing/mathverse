@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability and Stochastic Processes · Mathverse</title>
+<style>:root{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f4ee;color:#233d39}*{box-sizing:border-box}body{margin:0}header{display:flex;gap:25px;justify-content:space-between;border-bottom:1px solid #d9e1d6;padding:25px max(25px,calc((100vw - 1000px)/2));font-size:12px}a{color:#176951}main{max-width:1000px;margin:50px auto;padding:0 25px 60px}.eyebrow{font-size:10px;letter-spacing:2px;color:#176951}h1{font:46px/1.1 Georgia,serif;margin:16px 0 20px}.intro{font-size:15px;line-height:1.85;max-width:750px;color:#687b73}.download{display:inline-block;margin:5px 0 32px;font-size:12px}details{background:#fcfcf8;border:1px solid #d9e1d6;border-radius:9px;margin:14px 0;padding:20px}summary{cursor:pointer;font:23px/1.3 Georgia,serif}details details summary{font-size:20px}p{line-height:1.9;font-size:13px;color:#687b73}h3{font-size:16px;margin-top:25px}h4{font-size:13px;margin-top:22px}.book-subsection{margin-left:20px;border-left:2px solid #dde6d7;padding-left:18px}a:focus-visible,summary:focus-visible{outline:2px solid #176951;outline-offset:5px}@media(max-width:600px){main{margin-top:30px;padding:0 18px 40px}h1{font-size:35px}details{padding:14px}summary{font-size:20px}header{padding:20px 18px}.book-subsection{margin-left:5px;padding-left:12px}}
+
+body{background:#f8faf6}header{flex-wrap:wrap}header:empty{display:none}
+h2,h3{font-family:Georgia,serif;font-weight:400}h2{font-size:27px;margin:1.7em 0 .5em}
+h3{font-size:21px}h4{font-size:17px}h5{font-size:15px}h6{font-size:14px;font-weight:400;margin:.55rem 0 .55rem 1.2rem}
+p,li,td,th{font-size:15px;color:#304d45;line-height:1.7}li{margin:.4em 0}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #d9e1d6;padding:12px;vertical-align:top}th{background:#eaf1e9}footer{border-top:1px solid #d9e1d6;margin-top:50px;padding-top:20px;color:#506962;font-size:13px}
+@media(max-width:640px){th,td{font-size:13px;overflow-wrap:anywhere;padding:8px 5px}h1{overflow-wrap:anywhere}}
+@media print{header{display:none}tr,li{break-inside:avoid}h2,h3,h4,h5{break-after:avoid}main{padding:0;margin:0}}</style></head>
+<body><header></header>
+<main><div class="eyebrow">MATHVERSE · GRADUATE SYLLABUS</div><h1>Probability and Stochastic Processes</h1>
+<h2 id="audience-and-prerequisites">Audience and prerequisites</h2>
+<p>Measure theory, integration, real analysis, and elementary linear algebra.</p>
+<h2 id="learning-outcomes">Learning outcomes</h2>
+<p>By the end of the course, a student should be able to</p>
+<ul>
+<li>state the central definitions and explain the role of their hypotheses;</li>
+<li>prove and apply the core theorems in the syllabus, identifying which results are imported;</li>
+<li>construct examples and counterexamples that test the scope of a claim;</li>
+<li>connect the subject to at least one neighboring area without treating an analogy as a proof.</li>
+</ul>
+<h2 id="chapter-sequence">Chapter sequence</h2>
+<ol type="1">
+<li><strong>Probability spaces and random variables.</strong> Measurability, distributions, expectation, independence, and examples.</li>
+<li><strong>Modes of convergence.</strong> Almost sure, in probability, in Lp, and in distribution; implications and counterexamples.</li>
+<li><strong>Limit theorems.</strong> Borel–Cantelli, strong and weak laws, characteristic functions, and central limit theorem.</li>
+<li><strong>Conditional expectation.</strong> Radon–Nikodym construction, conditioning, filtrations, and martingale viewpoint.</li>
+<li><strong>Martingales.</strong> Stopping times, optional stopping conditions, convergence theorems, and inequalities.</li>
+<li><strong>Markov chains.</strong> Transition kernels, recurrence, invariant measures, and convergence.</li>
+<li><strong>Poisson processes.</strong> Counting processes, interarrival structure, thinning, and superposition.</li>
+<li><strong>Brownian motion.</strong> Construction properties, paths, Gaussian increments, and scaling.</li>
+<li><strong>Stochastic integration.</strong> Itô integral, isometry, Itô formula, and stochastic differential equations.</li>
+<li><strong>Diffusions and generators.</strong> Kolmogorov equations, generators, martingale problems, and boundary behavior.</li>
+<li><strong>Stationary processes.</strong> Autocorrelation, spectral viewpoint, ergodic theorem, and selected applications.</li>
+<li><strong>Optional advanced modules.</strong> Large deviations, stochastic calculus for finance, interacting systems, or random graphs.</li>
+</ol>
+<h2 id="detailed-table-of-contents">Detailed Table of Contents</h2>
+<h3 id="part-i--foundations-and-core-language">Part I — Foundations and Core Language</h3>
+<h4 id="chapter-1-probability-spaces-and-random-variables">Chapter 1. Probability spaces and random variables</h4>
+<h5 id="11-measure-theoretic-foundations">1.1 Measure-theoretic foundations</h5>
+<h6 id="111-probability-spaces">1.1.1 Probability spaces</h6>
+<h6 id="112-measurable-random-variables">1.1.2 Measurable random variables</h6>
+<h6 id="113-distributions">1.1.3 Distributions</h6>
+<h5 id="12-expectation-and-independence">1.2 Expectation and independence</h5>
+<h6 id="121-integration">1.2.1 Integration</h6>
+<h6 id="122-product-measures">1.2.2 Product measures</h6>
+<h6 id="123-independence-and-conditioning-basics">1.2.3 Independence and conditioning basics</h6>
+<h4 id="chapter-2-convergence-and-limit-laws">Chapter 2. Convergence and limit laws</h4>
+<h5 id="21-modes-of-convergence">2.1 Modes of convergence</h5>
+<h6 id="211-almost-sure">2.1.1 Almost sure</h6>
+<h6 id="212-in-probability">2.1.2 In probability</h6>
+<h6 id="213-in-lp">2.1.3 In Lp</h6>
+<h6 id="214-in-distribution">2.1.4 In distribution</h6>
+<h5 id="22-laws-of-large-numbers">2.2 Laws of large numbers</h5>
+<h6 id="221-borelcantelli">2.2.1 Borel–Cantelli</h6>
+<h6 id="222-weak-law">2.2.2 Weak law</h6>
+<h6 id="223-strong-law">2.2.3 Strong law</h6>
+<h4 id="chapter-3-characteristic-functions-and-central-limits">Chapter 3. Characteristic functions and central limits</h4>
+<h5 id="31-characteristic-functions">3.1 Characteristic functions</h5>
+<h6 id="311-fourier-transforms">3.1.1 Fourier transforms</h6>
+<h6 id="312-uniqueness">3.1.2 Uniqueness</h6>
+<h6 id="313-continuity-theorem">3.1.3 Continuity theorem</h6>
+<h5 id="32-central-limit-theory">3.2 Central limit theory</h5>
+<h6 id="321-classical-clt">3.2.1 Classical CLT</h6>
+<h6 id="322-triangular-arrays">3.2.2 Triangular arrays</h6>
+<h6 id="323-selected-refinements">3.2.3 Selected refinements</h6>
+<h3 id="part-ii--central-theory-and-techniques">Part II — Central Theory and Techniques</h3>
+<h4 id="chapter-4-conditional-expectation-and-martingales">Chapter 4. Conditional expectation and martingales</h4>
+<h5 id="41-conditional-expectation">4.1 Conditional expectation</h5>
+<h6 id="411-radonnikodym-definition">4.1.1 Radon–Nikodym definition</h6>
+<h6 id="412-tower-property">4.1.2 Tower property</h6>
+<h6 id="413-conditional-distributions">4.1.3 Conditional distributions</h6>
+<h5 id="42-martingale-basics">4.2 Martingale basics</h5>
+<h6 id="421-filtrations">4.2.1 Filtrations</h6>
+<h6 id="422-adaptedness">4.2.2 Adaptedness</h6>
+<h6 id="423-examples-and-stopping-times">4.2.3 Examples and stopping times</h6>
+<h4 id="chapter-5-martingale-theorems">Chapter 5. Martingale theorems</h4>
+<h5 id="51-inequalities">5.1 Inequalities</h5>
+<h6 id="511-doob-inequalities">5.1.1 Doob inequalities</h6>
+<h6 id="512-maximal-estimates">5.1.2 Maximal estimates</h6>
+<h6 id="513-upcrossings">5.1.3 Upcrossings</h6>
+<h5 id="52-convergence-and-stopping">5.2 Convergence and stopping</h5>
+<h6 id="521-martingale-convergence">5.2.1 Martingale convergence</h6>
+<h6 id="522-optional-stopping-hypotheses">5.2.2 Optional stopping hypotheses</h6>
+<h6 id="523-counterexamples">5.2.3 Counterexamples</h6>
+<h4 id="chapter-6-markov-chains-and-processes">Chapter 6. Markov chains and processes</h4>
+<h5 id="61-discrete-time-chains">6.1 Discrete-time chains</h5>
+<h6 id="611-transition-matrices">6.1.1 Transition matrices</h6>
+<h6 id="612-recurrence">6.1.2 Recurrence</h6>
+<h6 id="613-invariant-measures">6.1.3 Invariant measures</h6>
+<h5 id="62-continuous-time-processes">6.2 Continuous-time processes</h5>
+<h6 id="621-generators">6.2.1 Generators</h6>
+<h6 id="622-jump-chains">6.2.2 Jump chains</h6>
+<h6 id="623-semigroups">6.2.3 Semigroups</h6>
+<h4 id="chapter-7-poisson-and-renewal-processes">Chapter 7. Poisson and renewal processes</h4>
+<h5 id="71-poisson-process">7.1 Poisson process</h5>
+<h6 id="711-construction">7.1.1 Construction</h6>
+<h6 id="712-independent-increments">7.1.2 Independent increments</h6>
+<h6 id="713-thinning-and-superposition">7.1.3 Thinning and superposition</h6>
+<h5 id="72-renewal-theory">7.2 Renewal theory</h5>
+<h6 id="721-renewal-equation">7.2.1 Renewal equation</h6>
+<h6 id="722-reward-processes">7.2.2 Reward processes</h6>
+<h6 id="723-limit-behavior">7.2.3 Limit behavior</h6>
+<h4 id="chapter-8-brownian-motion">Chapter 8. Brownian motion</h4>
+<h5 id="81-construction-and-path-properties">8.1 Construction and path properties</h5>
+<h6 id="811-gaussian-increments">8.1.1 Gaussian increments</h6>
+<h6 id="812-continuity">8.1.2 Continuity</h6>
+<h6 id="813-scaling">8.1.3 Scaling</h6>
+<h5 id="82-martingale-characterization">8.2 Martingale characterization</h5>
+<h6 id="821-quadratic-variation">8.2.1 Quadratic variation</h6>
+<h6 id="822-reflection-principle">8.2.2 Reflection principle</h6>
+<h6 id="823-stopping-arguments">8.2.3 Stopping arguments</h6>
+<h3 id="part-iii--further-theory-and-applications">Part III — Further Theory and Applications</h3>
+<h4 id="chapter-9-stochastic-integration-and-sdes">Chapter 9. Stochastic integration and SDEs</h4>
+<h5 id="91-itô-integral">9.1 Itô integral</h5>
+<h6 id="911-simple-adapted-processes">9.1.1 Simple adapted processes</h6>
+<h6 id="912-isometry">9.1.2 Isometry</h6>
+<h6 id="913-extension">9.1.3 Extension</h6>
+<h5 id="92-itô-calculus">9.2 Itô calculus</h5>
+<h6 id="921-itô-formula">9.2.1 Itô formula</h6>
+<h6 id="922-existence-and-uniqueness-for-sdes">9.2.2 Existence and uniqueness for SDEs</h6>
+<h6 id="923-examples">9.2.3 Examples</h6>
+<h4 id="chapter-10-diffusions-and-advanced-processes">Chapter 10. Diffusions and advanced processes</h4>
+<h5 id="101-generators-and-pde">10.1 Generators and PDE</h5>
+<h6 id="1011-kolmogorov-equations">10.1.1 Kolmogorov equations</h6>
+<h6 id="1012-martingale-problem">10.1.2 Martingale problem</h6>
+<h6 id="1013-boundary-behavior">10.1.3 Boundary behavior</h6>
+<h5 id="102-further-topics">10.2 Further topics</h5>
+<h6 id="1021-stationarity-and-ergodicity">10.2.1 Stationarity and ergodicity</h6>
+<h6 id="1022-large-deviations">10.2.2 Large deviations</h6>
+<h6 id="1023-interacting-systems-or-random-graphs">10.2.3 Interacting systems or random graphs</h6>
+<h2 id="suggested-starting-references">Suggested starting references</h2>
+<ul>
+<li>Durrett, Probability: Theory and Examples</li>
+<li>Williams, Probability with Martingales</li>
+<li>Kallenberg, Foundations of Modern Probability</li>
+</ul>
+
+<footer>Mathverse research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</footer>
+</main></body></html>

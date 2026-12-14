@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Differential Geometry · Mathverse</title>
+<style>:root{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f4ee;color:#233d39}*{box-sizing:border-box}body{margin:0}header{display:flex;gap:25px;justify-content:space-between;border-bottom:1px solid #d9e1d6;padding:25px max(25px,calc((100vw - 1000px)/2));font-size:12px}a{color:#176951}main{max-width:1000px;margin:50px auto;padding:0 25px 60px}.eyebrow{font-size:10px;letter-spacing:2px;color:#176951}h1{font:46px/1.1 Georgia,serif;margin:16px 0 20px}.intro{font-size:15px;line-height:1.85;max-width:750px;color:#687b73}.download{display:inline-block;margin:5px 0 32px;font-size:12px}details{background:#fcfcf8;border:1px solid #d9e1d6;border-radius:9px;margin:14px 0;padding:20px}summary{cursor:pointer;font:23px/1.3 Georgia,serif}details details summary{font-size:20px}p{line-height:1.9;font-size:13px;color:#687b73}h3{font-size:16px;margin-top:25px}h4{font-size:13px;margin-top:22px}.book-subsection{margin-left:20px;border-left:2px solid #dde6d7;padding-left:18px}a:focus-visible,summary:focus-visible{outline:2px solid #176951;outline-offset:5px}@media(max-width:600px){main{margin-top:30px;padding:0 18px 40px}h1{font-size:35px}details{padding:14px}summary{font-size:20px}header{padding:20px 18px}.book-subsection{margin-left:5px;padding-left:12px}}
+
+body{background:#f8faf6}header{flex-wrap:wrap}header:empty{display:none}
+h2,h3{font-family:Georgia,serif;font-weight:400}h2{font-size:27px;margin:1.7em 0 .5em}
+h3{font-size:21px}h4{font-size:17px}h5{font-size:15px}h6{font-size:14px;font-weight:400;margin:.55rem 0 .55rem 1.2rem}
+p,li,td,th{font-size:15px;color:#304d45;line-height:1.7}li{margin:.4em 0}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #d9e1d6;padding:12px;vertical-align:top}th{background:#eaf1e9}footer{border-top:1px solid #d9e1d6;margin-top:50px;padding-top:20px;color:#506962;font-size:13px}
+@media(max-width:640px){th,td{font-size:13px;overflow-wrap:anywhere;padding:8px 5px}h1{overflow-wrap:anywhere}}
+@media print{header{display:none}tr,li{break-inside:avoid}h2,h3,h4,h5{break-after:avoid}main{padding:0;margin:0}}</style></head>
+<body><header></header>
+<main><div class="eyebrow">MATHVERSE · GRADUATE SYLLABUS</div><h1>Differential Geometry</h1>
+<h2 id="audience-and-prerequisites">Audience and prerequisites</h2>
+<p>Advanced calculus, linear algebra, point-set topology, and proof-based real analysis.</p>
+<h2 id="learning-outcomes">Learning outcomes</h2>
+<p>By the end of the course, a student should be able to</p>
+<ul>
+<li>state the central definitions and explain the role of their hypotheses;</li>
+<li>prove and apply the core theorems in the syllabus, identifying which results are imported;</li>
+<li>construct examples and counterexamples that test the scope of a claim;</li>
+<li>connect the subject to at least one neighboring area without treating an analogy as a proof.</li>
+</ul>
+<h2 id="chapter-sequence">Chapter sequence</h2>
+<ol type="1">
+<li><strong>Smooth manifolds.</strong> Charts, atlases, smooth maps, submanifolds, and standard examples.</li>
+<li><strong>Tangent and cotangent structures.</strong> Tangent spaces, vector fields, covectors, bundles, and differential forms.</li>
+<li><strong>Tensor calculus.</strong> Tensor bundles, pullbacks, contractions, and coordinate-independent calculations.</li>
+<li><strong>Differential forms and integration.</strong> Exterior derivative, orientation, integration on manifolds, and Stokes theorem.</li>
+<li><strong>Vector fields and flows.</strong> Lie brackets, flows, Lie derivative, Frobenius theorem, and distributions.</li>
+<li><strong>Riemannian metrics.</strong> Metric tensors, lengths, angles, volume, and induced metrics.</li>
+<li><strong>Connections and covariant derivatives.</strong> Affine connections, parallel transport, torsion, and metric compatibility.</li>
+<li><strong>Geodesics and completeness.</strong> Geodesic equation, exponential map, normal neighborhoods, and completeness.</li>
+<li><strong>Curvature.</strong> Riemann, Ricci, and sectional curvature; symmetries and model spaces.</li>
+<li><strong>Submanifold geometry.</strong> Second fundamental form, Gauss and Codazzi equations, and examples.</li>
+<li><strong>Global theorems.</strong> Gauss–Bonnet, comparison ideas, and links to topology.</li>
+<li><strong>Optional advanced modules.</strong> Lie groups, symplectic geometry, gauge theory, geometric analysis, or general relativity.</li>
+</ol>
+<h2 id="detailed-table-of-contents">Detailed Table of Contents</h2>
+<h3 id="part-i--foundations-and-core-language">Part I — Foundations and Core Language</h3>
+<h4 id="chapter-1-smooth-manifolds">Chapter 1. Smooth manifolds</h4>
+<h5 id="11-charts-and-atlases">1.1 Charts and atlases</h5>
+<h6 id="111-smooth-compatibility">1.1.1 Smooth compatibility</h6>
+<h6 id="112-maximal-atlases">1.1.2 Maximal atlases</h6>
+<h6 id="113-standard-examples">1.1.3 Standard examples</h6>
+<h5 id="12-smooth-maps-and-submanifolds">1.2 Smooth maps and submanifolds</h5>
+<h6 id="121-rank-theorem">1.2.1 Rank theorem</h6>
+<h6 id="122-regular-level-sets">1.2.2 Regular level sets</h6>
+<h6 id="123-embeddings">1.2.3 Embeddings</h6>
+<h4 id="chapter-2-tangent-and-cotangent-geometry">Chapter 2. Tangent and cotangent geometry</h4>
+<h5 id="21-tangent-spaces">2.1 Tangent spaces</h5>
+<h6 id="211-derivations-and-curves">2.1.1 Derivations and curves</h6>
+<h6 id="212-tangent-maps">2.1.2 Tangent maps</h6>
+<h6 id="213-vector-fields">2.1.3 Vector fields</h6>
+<h5 id="22-cotangent-spaces">2.2 Cotangent spaces</h5>
+<h6 id="221-covectors">2.2.1 Covectors</h6>
+<h6 id="222-cotangent-bundles">2.2.2 Cotangent bundles</h6>
+<h6 id="223-pullbacks">2.2.3 Pullbacks</h6>
+<h4 id="chapter-3-tensor-fields-and-differential-forms">Chapter 3. Tensor fields and differential forms</h4>
+<h5 id="31-tensor-algebra">3.1 Tensor algebra</h5>
+<h6 id="311-tensor-bundles">3.1.1 Tensor bundles</h6>
+<h6 id="312-coordinate-transformations">3.1.2 Coordinate transformations</h6>
+<h6 id="313-contractions">3.1.3 Contractions</h6>
+<h5 id="32-differential-forms">3.2 Differential forms</h5>
+<h6 id="321-wedge-product">3.2.1 Wedge product</h6>
+<h6 id="322-exterior-derivative">3.2.2 Exterior derivative</h6>
+<h6 id="323-pullback-naturality">3.2.3 Pullback naturality</h6>
+<h3 id="part-ii--central-theory-and-techniques">Part II — Central Theory and Techniques</h3>
+<h4 id="chapter-4-integration-and-stokes-theorem">Chapter 4. Integration and Stokes theorem</h4>
+<h5 id="41-orientations">4.1 Orientations</h5>
+<h6 id="411-orientation-forms">4.1.1 Orientation forms</h6>
+<h6 id="412-boundaries">4.1.2 Boundaries</h6>
+<h6 id="413-integration">4.1.3 Integration</h6>
+<h5 id="42-generalized-stokes">4.2 Generalized Stokes</h5>
+<h6 id="421-partitions-of-unity">4.2.1 Partitions of unity</h6>
+<h6 id="422-theorem-statement">4.2.2 Theorem statement</h6>
+<h6 id="423-classical-identities">4.2.3 Classical identities</h6>
+<h4 id="chapter-5-vector-fields-flows-and-distributions">Chapter 5. Vector fields, flows, and distributions</h4>
+<h5 id="51-flows">5.1 Flows</h5>
+<h6 id="511-existence-and-uniqueness">5.1.1 Existence and uniqueness</h6>
+<h6 id="512-local-flows">5.1.2 Local flows</h6>
+<h6 id="513-lie-derivative">5.1.3 Lie derivative</h6>
+<h5 id="52-integrability">5.2 Integrability</h5>
+<h6 id="521-lie-brackets">5.2.1 Lie brackets</h6>
+<h6 id="522-frobenius-theorem">5.2.2 Frobenius theorem</h6>
+<h6 id="523-foliations">5.2.3 Foliations</h6>
+<h4 id="chapter-6-riemannian-geometry">Chapter 6. Riemannian geometry</h4>
+<h5 id="61-metrics-and-lengths">6.1 Metrics and lengths</h5>
+<h6 id="611-riemannian-metrics">6.1.1 Riemannian metrics</h6>
+<h6 id="612-volume">6.1.2 Volume</h6>
+<h6 id="613-induced-structures">6.1.3 Induced structures</h6>
+<h5 id="62-levi-civita-connection">6.2 Levi-Civita connection</h5>
+<h6 id="621-metric-compatibility">6.2.1 Metric compatibility</h6>
+<h6 id="622-torsion-free-property">6.2.2 Torsion-free property</h6>
+<h6 id="623-coordinate-formula">6.2.3 Coordinate formula</h6>
+<h4 id="chapter-7-geodesics-and-completeness">Chapter 7. Geodesics and completeness</h4>
+<h5 id="71-geodesic-equation">7.1 Geodesic equation</h5>
+<h6 id="711-geodesic-flow">7.1.1 Geodesic flow</h6>
+<h6 id="712-exponential-map">7.1.2 Exponential map</h6>
+<h6 id="713-normal-neighborhoods">7.1.3 Normal neighborhoods</h6>
+<h5 id="72-completeness">7.2 Completeness</h5>
+<h6 id="721-hopfrinow-theorem">7.2.1 Hopf–Rinow theorem</h6>
+<h6 id="722-minimizing-geodesics">7.2.2 Minimizing geodesics</h6>
+<h6 id="723-metric-completeness">7.2.3 Metric completeness</h6>
+<h4 id="chapter-8-curvature">Chapter 8. Curvature</h4>
+<h5 id="81-curvature-tensor">8.1 Curvature tensor</h5>
+<h6 id="811-definitions-and-symmetries">8.1.1 Definitions and symmetries</h6>
+<h6 id="812-sectional-curvature">8.1.2 Sectional curvature</h6>
+<h6 id="813-ricci-curvature">8.1.3 Ricci curvature</h6>
+<h5 id="82-model-spaces-and-comparison">8.2 Model spaces and comparison</h5>
+<h6 id="821-constant-curvature">8.2.1 Constant curvature</h6>
+<h6 id="822-jacobi-fields">8.2.2 Jacobi fields</h6>
+<h6 id="823-comparison-themes">8.2.3 Comparison themes</h6>
+<h3 id="part-iii--further-theory-and-applications">Part III — Further Theory and Applications</h3>
+<h4 id="chapter-9-submanifold-geometry">Chapter 9. Submanifold geometry</h4>
+<h5 id="91-second-fundamental-form">9.1 Second fundamental form</h5>
+<h6 id="911-shape-operator">9.1.1 Shape operator</h6>
+<h6 id="912-normal-connection">9.1.2 Normal connection</h6>
+<h6 id="913-principal-curvatures">9.1.3 Principal curvatures</h6>
+<h5 id="92-gausscodazzi-equations">9.2 Gauss–Codazzi equations</h5>
+<h6 id="921-intrinsic-versus-extrinsic-curvature">9.2.1 Intrinsic versus extrinsic curvature</h6>
+<h6 id="922-hypersurface-examples">9.2.2 Hypersurface examples</h6>
+<h6 id="923-rigidity-themes">9.2.3 Rigidity themes</h6>
+<h4 id="chapter-10-global-geometry-and-extensions">Chapter 10. Global geometry and extensions</h4>
+<h5 id="101-gaussbonnet">10.1 Gauss–Bonnet</h5>
+<h6 id="1011-curvature-integrals">10.1.1 Curvature integrals</h6>
+<h6 id="1012-euler-characteristic">10.1.2 Euler characteristic</h6>
+<h6 id="1013-surfaces">10.1.3 Surfaces</h6>
+<h5 id="102-further-subjects">10.2 Further subjects</h5>
+<h6 id="1021-lie-groups">10.2.1 Lie groups</h6>
+<h6 id="1022-symplectic-geometry">10.2.2 Symplectic geometry</h6>
+<h6 id="1023-gauge-theory-or-geometric-analysis">10.2.3 Gauge theory or geometric analysis</h6>
+<h2 id="suggested-starting-references">Suggested starting references</h2>
+<ul>
+<li>Lee, Introduction to Smooth Manifolds</li>
+<li>Lee, Introduction to Riemannian Manifolds</li>
+<li>do Carmo, Riemannian Geometry</li>
+</ul>
+
+<footer>Mathverse research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</footer>
+</main></body></html>

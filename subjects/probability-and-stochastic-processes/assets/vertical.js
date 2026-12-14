@@ -230,7 +230,7 @@
     });
   }
 
-  document.title = graph.subject.title + ' · Meta-Math';
+  document.title = graph.subject.title + ' · Mathverse';
   $('subjectTitle').textContent = graph.subject.title;
   $('region-summary').textContent = groups.length + ' connected regions in ' + graph.subject.title + '. Follow the itinerary or jump to a region.';
   $('inventory').textContent = `${nodes.length} objects · ${edges.length} connections · ${groups.length} regions`;

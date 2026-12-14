@@ -1,4 +1,4 @@
-/* Meta-Math explorer — offline, dependency-free, schema version 1. */
+/* Mathverse explorer — offline, dependency-free, schema version 1. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -20,7 +20,7 @@
   function el(tag, cls, text) { const e=document.createElement(tag); if(cls)e.className=cls; if(text!==undefined)e.textContent=text; return e; }
   function toast(message) { $('toast').textContent=message; $('toast').hidden=false; clearTimeout(toastTimer); toastTimer=setTimeout(()=>$('toast').hidden=true,5000); }
   function validate(input) {
-    if(!input || input.schemaVersion!==1 || !input.subject || typeof input.subject.id!=='string' || !input.subject.id || typeof input.subject.title!=='string') throw Error('Expected a Meta-Math graph with schemaVersion 1 and a subject ID and title.');
+    if(!input || input.schemaVersion!==1 || !input.subject || typeof input.subject.id!=='string' || !input.subject.id || typeof input.subject.title!=='string') throw Error('Expected a Mathverse graph with schemaVersion 1 and a subject ID and title.');
     if(input.subject.id!==base.subject.id || input.subject.prefix!==base.subject.prefix) throw Error('This file belongs to another subject. Open that subject’s own explorer.');
     if(!Array.isArray(input.nodes)||!Array.isArray(input.edges)) throw Error('The graph needs nodes and edges arrays.');
     if(input.nodes.length>20000||input.edges.length>100000) throw Error('This explorer accepts up to 20,000 nodes and 100,000 connections per file.');
@@ -61,7 +61,7 @@
   function indexData(){byId=new Map(data.nodes.map(n=>[n.id,n]));outgoing=new Map();incoming=new Map();for(const n of data.nodes){outgoing.set(n.id,[]);incoming.set(n.id,[]);}for(const e of data.edges){outgoing.get(e.source).push(e);incoming.get(e.target).push(e);}}
   function setup(){
     indexData();$('subjectTitle').textContent=data.subject.title;$('category').textContent=clean(data.subject.category);
-    document.title='Meta-Math · '+data.subject.title;$('libraryLink').href='../../index.html';
+    document.title='Mathverse · '+data.subject.title;$('libraryLink').href='../../index.html';
     const oldGroup=$('region').value;$('region').replaceChildren();
     for(const [v,t] of [['all','Entire subject'],...(data.groups||[]).map(g=>[g.id,g.title])]){const o=el('option','',t);o.value=v;$('region').append(o);}
     if([...$('region').options].some(o=>o.value===oldGroup))$('region').value=oldGroup;
@@ -103,7 +103,7 @@
   }
   function reach(id,direction,allowed){const result=new Set([id]),q=[id],map=direction==='in'?incoming:outgoing;for(let i=0;i<q.length;i++)for(const e of map.get(q[i])||[]){if(!edgeAllowed(e))continue;const next=direction==='in'?e.source:e.target;if(allowed.has(next)&&!result.has(next)){result.add(next);q.push(next);}}return result;}
   function findPath(start,end,allowed){const prev=new Map([[start,null]]),q=[start];for(let i=0;i<q.length;i++){if(q[i]===end)break;for(const e of outgoing.get(q[i])||[])if(edgeAllowed(e)&&allowed.has(e.target)&&!prev.has(e.target)){prev.set(e.target,q[i]);q.push(e.target);}}if(!prev.has(end))return [];const path=[];for(let p=end;p!==null;p=prev.get(p))path.push(p);return path.reverse();}
-  function candidates(){const layer=$('layer').value,depth=+$('depth').value,region=$('region').value,kind=$('kindFilter').value;return data.nodes.filter(n=>(layer==='all'||n.layer===layer)&&(n.layer!=='book'||n.depth<=depth)&&(region==='all'||n.group===region)&&(kind==='all'||n.kind===kind));}
+  function candidates(){const layer=$('layer').value,depth=+$('depth').value,region=$('region').value,kind=$('kindFilter').value;return data.nodes.filter(n=>(layer==='all'||n.layer===layer)&&(layer!=='book'||n.depth<=depth)&&(region==='all'||n.group===region)&&(kind==='all'||n.kind===kind));}
   function rebuild(shouldFit=true){
     let nodes=candidates(),allowed=new Set(nodes.map(n=>n.id)); const mode=$('focus').value;pathIds=new Set();
     const prevTarget=$('pathTarget').value; const frag=document.createDocumentFragment();for(const n of nodes){const o=el('option','',n.title);o.value=n.id;frag.append(o);}$('pathTarget').replaceChildren(frag);if(allowed.has(prevTarget))$('pathTarget').value=prevTarget;

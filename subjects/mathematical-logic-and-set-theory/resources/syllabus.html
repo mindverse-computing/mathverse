@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematical Logic and Set Theory · Mathverse</title>
+<style>:root{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f4ee;color:#233d39}*{box-sizing:border-box}body{margin:0}header{display:flex;gap:25px;justify-content:space-between;border-bottom:1px solid #d9e1d6;padding:25px max(25px,calc((100vw - 1000px)/2));font-size:12px}a{color:#176951}main{max-width:1000px;margin:50px auto;padding:0 25px 60px}.eyebrow{font-size:10px;letter-spacing:2px;color:#176951}h1{font:46px/1.1 Georgia,serif;margin:16px 0 20px}.intro{font-size:15px;line-height:1.85;max-width:750px;color:#687b73}.download{display:inline-block;margin:5px 0 32px;font-size:12px}details{background:#fcfcf8;border:1px solid #d9e1d6;border-radius:9px;margin:14px 0;padding:20px}summary{cursor:pointer;font:23px/1.3 Georgia,serif}details details summary{font-size:20px}p{line-height:1.9;font-size:13px;color:#687b73}h3{font-size:16px;margin-top:25px}h4{font-size:13px;margin-top:22px}.book-subsection{margin-left:20px;border-left:2px solid #dde6d7;padding-left:18px}a:focus-visible,summary:focus-visible{outline:2px solid #176951;outline-offset:5px}@media(max-width:600px){main{margin-top:30px;padding:0 18px 40px}h1{font-size:35px}details{padding:14px}summary{font-size:20px}header{padding:20px 18px}.book-subsection{margin-left:5px;padding-left:12px}}
+
+body{background:#f8faf6}header{flex-wrap:wrap}header:empty{display:none}
+h2,h3{font-family:Georgia,serif;font-weight:400}h2{font-size:27px;margin:1.7em 0 .5em}
+h3{font-size:21px}h4{font-size:17px}h5{font-size:15px}h6{font-size:14px;font-weight:400;margin:.55rem 0 .55rem 1.2rem}
+p,li,td,th{font-size:15px;color:#304d45;line-height:1.7}li{margin:.4em 0}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #d9e1d6;padding:12px;vertical-align:top}th{background:#eaf1e9}footer{border-top:1px solid #d9e1d6;margin-top:50px;padding-top:20px;color:#506962;font-size:13px}
+@media(max-width:640px){th,td{font-size:13px;overflow-wrap:anywhere;padding:8px 5px}h1{overflow-wrap:anywhere}}
+@media print{header{display:none}tr,li{break-inside:avoid}h2,h3,h4,h5{break-after:avoid}main{padding:0;margin:0}}</style></head>
+<body><header></header>
+<main><div class="eyebrow">MATHVERSE · GRADUATE SYLLABUS</div><h1>Mathematical Logic and Set Theory</h1>
+<h2 id="audience-and-prerequisites">Audience and prerequisites</h2>
+<p>Proof-writing, discrete mathematics, and basic set theory; some courses assume algebra or computability.</p>
+<h2 id="learning-outcomes">Learning outcomes</h2>
+<p>By the end of the course, a student should be able to</p>
+<ul>
+<li>state the central definitions and explain the role of their hypotheses;</li>
+<li>prove and apply the core theorems in the syllabus, identifying which results are imported;</li>
+<li>construct examples and counterexamples that test the scope of a claim;</li>
+<li>connect the subject to at least one neighboring area without treating an analogy as a proof.</li>
+</ul>
+<h2 id="chapter-sequence">Chapter sequence</h2>
+<ol type="1">
+<li><strong>Formal languages and proof systems.</strong> Syntax, derivations, semantics, soundness, completeness, and formalization.</li>
+<li><strong>First-order logic.</strong> Structures, satisfaction, logical consequence, compactness, and Löwenheim–Skolem.</li>
+<li><strong>Model theory.</strong> Types, elementary extensions, quantifier elimination, saturation, and examples.</li>
+<li><strong>Computability.</strong> Turing machines, recursive and recursively enumerable sets, undecidability, and reductions.</li>
+<li><strong>Gödel theorems.</strong> Representability, incompleteness, consistency limitations, and scope of the theorems.</li>
+<li><strong>Proof theory.</strong> Natural deduction, sequent calculus, cut elimination, and consistency methods.</li>
+<li><strong>Axiomatic set theory.</strong> ZF/ZFC axioms, ordinals, transfinite recursion, and well-ordering.</li>
+<li><strong>Cardinal arithmetic.</strong> Cardinals, cofinality, regular and singular cardinals, and continuum questions.</li>
+<li><strong>Choice and independence.</strong> Axiom of choice, equivalent forms, constructibility, and independence results.</li>
+<li><strong>Forcing.</strong> Generic extensions, forcing relation, preservation, and a first independence application.</li>
+<li><strong>Alternative foundations.</strong> Constructive logic, type theory, and categorical foundations as comparative modules.</li>
+<li><strong>Research practice.</strong> Formal statement auditing, model construction, independence maps, and dependency tracking.</li>
+</ol>
+<h2 id="detailed-table-of-contents">Detailed Table of Contents</h2>
+<h3 id="part-i--foundations-and-core-language">Part I — Foundations and Core Language</h3>
+<h4 id="chapter-1-formal-languages-and-deductive-systems">Chapter 1. Formal languages and deductive systems</h4>
+<h5 id="11-syntax">1.1 Syntax</h5>
+<h6 id="111-terms-and-formulas">1.1.1 Terms and formulas</h6>
+<h6 id="112-free-and-bound-variables">1.1.2 Free and bound variables</h6>
+<h6 id="113-substitution">1.1.3 Substitution</h6>
+<h5 id="12-proof-systems">1.2 Proof systems</h5>
+<h6 id="121-natural-deduction">1.2.1 Natural deduction</h6>
+<h6 id="122-sequent-calculus">1.2.2 Sequent calculus</h6>
+<h6 id="123-soundness">1.2.3 Soundness</h6>
+<h4 id="chapter-2-first-order-semantics">Chapter 2. First-order semantics</h4>
+<h5 id="21-structures-and-satisfaction">2.1 Structures and satisfaction</h5>
+<h6 id="211-interpretations">2.1.1 Interpretations</h6>
+<h6 id="212-truth">2.1.2 Truth</h6>
+<h6 id="213-elementary-equivalence">2.1.3 Elementary equivalence</h6>
+<h5 id="22-completeness-and-compactness">2.2 Completeness and compactness</h5>
+<h6 id="221-completeness-theorem">2.2.1 Completeness theorem</h6>
+<h6 id="222-compactness-theorem">2.2.2 Compactness theorem</h6>
+<h6 id="223-löwenheimskolem">2.2.3 Löwenheim–Skolem</h6>
+<h4 id="chapter-3-model-theory">Chapter 3. Model theory</h4>
+<h5 id="31-types-and-theories">3.1 Types and theories</h5>
+<h6 id="311-complete-theories">3.1.1 Complete theories</h6>
+<h6 id="312-types">3.1.2 Types</h6>
+<h6 id="313-omitting-types">3.1.3 Omitting types</h6>
+<h5 id="32-saturated-and-homogeneous-models">3.2 Saturated and homogeneous models</h5>
+<h6 id="321-elementary-extensions">3.2.1 Elementary extensions</h6>
+<h6 id="322-back-and-forth">3.2.2 Back-and-forth</h6>
+<h6 id="323-categoricity">3.2.3 Categoricity</h6>
+<h3 id="part-ii--central-theory-and-techniques">Part II — Central Theory and Techniques</h3>
+<h4 id="chapter-4-computability-theory">Chapter 4. Computability theory</h4>
+<h5 id="41-turing-computation">4.1 Turing computation</h5>
+<h6 id="411-machines">4.1.1 Machines</h6>
+<h6 id="412-recursive-functions">4.1.2 Recursive functions</h6>
+<h6 id="413-universal-programs">4.1.3 Universal programs</h6>
+<h5 id="42-undecidability">4.2 Undecidability</h5>
+<h6 id="421-halting-problem">4.2.1 Halting problem</h6>
+<h6 id="422-many-one-reductions">4.2.2 Many-one reductions</h6>
+<h6 id="423-recursively-enumerable-sets">4.2.3 Recursively enumerable sets</h6>
+<h4 id="chapter-5-incompleteness-and-formal-arithmetic">Chapter 5. Incompleteness and formal arithmetic</h4>
+<h5 id="51-representability">5.1 Representability</h5>
+<h6 id="511-coding-syntax">5.1.1 Coding syntax</h6>
+<h6 id="512-primitive-recursive-relations">5.1.2 Primitive recursive relations</h6>
+<h6 id="513-derivability-conditions">5.1.3 Derivability conditions</h6>
+<h5 id="52-gödel-theorems">5.2 Gödel theorems</h5>
+<h6 id="521-first-and-second-incompleteness">5.2.1 First and second incompleteness</h6>
+<h6 id="522-consistency-assumptions">5.2.2 Consistency assumptions</h6>
+<h6 id="523-scope">5.2.3 Scope</h6>
+<h4 id="chapter-6-proof-theory">Chapter 6. Proof theory</h4>
+<h5 id="61-normalization-and-cut-elimination">6.1 Normalization and cut elimination</h5>
+<h6 id="611-natural-deduction-normalization">6.1.1 Natural deduction normalization</h6>
+<h6 id="612-sequent-calculus">6.1.2 Sequent calculus</h6>
+<h6 id="613-cut-elimination">6.1.3 Cut elimination</h6>
+<h5 id="62-ordinal-methods">6.2 Ordinal methods</h5>
+<h6 id="621-consistency-proofs">6.2.1 Consistency proofs</h6>
+<h6 id="622-proof-theoretic-ordinals">6.2.2 Proof-theoretic ordinals</h6>
+<h6 id="623-limits-of-formalization">6.2.3 Limits of formalization</h6>
+<h4 id="chapter-7-axiomatic-set-theory">Chapter 7. Axiomatic set theory</h4>
+<h5 id="71-zf-and-zfc">7.1 ZF and ZFC</h5>
+<h6 id="711-extensionality-and-foundation">7.1.1 Extensionality and foundation</h6>
+<h6 id="712-replacement">7.1.2 Replacement</h6>
+<h6 id="713-choice">7.1.3 Choice</h6>
+<h5 id="72-ordinals-and-recursion">7.2 Ordinals and recursion</h5>
+<h6 id="721-ordinal-arithmetic">7.2.1 Ordinal arithmetic</h6>
+<h6 id="722-transfinite-recursion">7.2.2 Transfinite recursion</h6>
+<h6 id="723-well-orders">7.2.3 Well-orders</h6>
+<h4 id="chapter-8-cardinals-and-combinatorics">Chapter 8. Cardinals and combinatorics</h4>
+<h5 id="81-cardinal-arithmetic">8.1 Cardinal arithmetic</h5>
+<h6 id="811-cardinal-operations">8.1.1 Cardinal operations</h6>
+<h6 id="812-cofinality">8.1.2 Cofinality</h6>
+<h6 id="813-regular-and-singular-cardinals">8.1.3 Regular and singular cardinals</h6>
+<h5 id="82-combinatorial-principles">8.2 Combinatorial principles</h5>
+<h6 id="821-trees">8.2.1 Trees</h6>
+<h6 id="822-stationary-sets">8.2.2 Stationary sets</h6>
+<h6 id="823-partition-relations">8.2.3 Partition relations</h6>
+<h3 id="part-iii--further-theory-and-applications">Part III — Further Theory and Applications</h3>
+<h4 id="chapter-9-constructibility-and-independence">Chapter 9. Constructibility and independence</h4>
+<h5 id="91-constructible-universe">9.1 Constructible universe</h5>
+<h6 id="911-l-and-relative-consistency">9.1.1 L and relative consistency</h6>
+<h6 id="912-condensation-overview">9.1.2 Condensation overview</h6>
+<h5 id="92-independence-results">9.2 Independence results</h5>
+<h6 id="921-continuum-hypothesis">9.2.1 Continuum hypothesis</h6>
+<h6 id="922-choice">9.2.2 Choice</h6>
+<h6 id="923-interpretation-of-relative-consistency">9.2.3 Interpretation of relative consistency</h6>
+<h4 id="chapter-10-forcing-and-advanced-foundations">Chapter 10. Forcing and advanced foundations</h4>
+<h5 id="101-forcing-basics">10.1 Forcing basics</h5>
+<h6 id="1011-partial-orders">10.1.1 Partial orders</h6>
+<h6 id="1012-names">10.1.2 Names</h6>
+<h6 id="1013-generic-extensions">10.1.3 Generic extensions</h6>
+<h5 id="102-applications-and-alternatives">10.2 Applications and alternatives</h5>
+<h6 id="1021-independence-proofs">10.2.1 Independence proofs</h6>
+<h6 id="1022-type-theory">10.2.2 Type theory</h6>
+<h6 id="1023-constructive-or-categorical-foundations">10.2.3 Constructive or categorical foundations</h6>
+<h2 id="suggested-starting-references">Suggested starting references</h2>
+<ul>
+<li>Enderton, A Mathematical Introduction to Logic</li>
+<li>Marker, Model Theory: An Introduction</li>
+<li>Jech, Set Theory</li>
+<li>Shoenfield, Mathematical Logic</li>
+</ul>
+
+<footer>Mathverse research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</footer>
+</main></body></html>

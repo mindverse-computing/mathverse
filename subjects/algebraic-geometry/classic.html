@@ -4,21 +4,21 @@
   <meta name="description" content="Explore the Algebraic Geometry dependency atlas: mathematical statements, supporting results and consequences.">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Algebraic Geometry · Meta-Math</title>
+  <title>Algebraic Geometry · Mathverse</title>
   <link rel="stylesheet" href="assets/explorer.css">
 <link rel="stylesheet" href="../../assets/integration.css">
 <link rel="stylesheet" href="../../assets/site-credit.css">
 </head>
 <body class="subject-atlas">
   <header class="masthead">
-    <a class="brand" href="#" id="libraryLink"><span class="mark">M<span>·</span></span><span>Meta-Math<small>GLOBAL MATHEMATICAL ATLAS</small></span></a>
-    <div class="subject-heading"><div class="subject-trail"><a href="../../index.html">← All subjects</a><span aria-hidden="true">/</span><span class="eyebrow" id="category"></span></div><h1 id="subjectTitle">Subject explorer</h1></div>
+    <a class="brand" href="../../index.html" id="libraryLink"><span class="mark">M<span>·</span></span><span>Mathverse<small>GLOBAL MATHEMATICAL ATLAS</small></span></a>
+    <div class="subject-heading"><div class="subject-trail"><a href="../../index.html#subjects">← All subjects</a><span aria-hidden="true">/</span><span class="eyebrow" id="category"></span></div><h1 id="subjectTitle">Subject explorer</h1></div>
     <div class="header-actions"><button id="globalButton">Entire subject</button><button id="expandButton">Expand map</button><button id="importButton">Import graph</button><button id="exportButton" class="primary">Export graph ↓</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
   </header>
 <!-- PROJECT BRIDGE START -->
 <section class="project-bridge" aria-label="Explore selected theorem proofs">
   <div><span class="bridge-eyebrow">FROM THE SUBJECT MAP TO THE PROOF</span><h2>Explore five selected theorems</h2><p>Follow each proof through its local agents, five functional components, and mathematical activities.</p></div>
-  <a class="project-bridge-link" href="projects/index.html">Open project dashboard <span aria-hidden="true">→</span><small>5 complete walkthroughs · PDF reports</small></a>
+  <a class="project-bridge-link" href="projects/index.html">Open project dashboard <span aria-hidden="true">→</span><small>5 complete walkthroughs</small></a>
 </section>
 <!-- PROJECT BRIDGE END -->
   <div class="workspace">
@@ -35,7 +35,7 @@
       <div class="nav-divider"></div><div class="nav-section"><h2>Build the knowledge graph</h2><p>Add precise theorem statements and justified connections as you develop the subject.</p><div class="button-row"><button id="addNode">+ Node</button><button id="addEdge">+ Connection</button></div></div>
       <div class="nav-divider"></div><div class="legend"><h2>Read the map</h2><p><i class="line conceptual"></i> Definition / language</p><p><i class="line proof"></i> Selected proof ingredient</p><p><i class="line consequence"></i> Direct consequence</p><p><i class="line bridge"></i> Conceptual bridge</p></div>
       <p class="hint">Arrows run from supporting objects to results that use them. Dependencies are selected mathematical relationships, not exhaustive proof certificates. Dashed node borders mark open conjectures.</p>
-      <div class="nav-footer"><a id="sourceLink" href="resources/meta-graph.md">Original map ↗</a><a id="bookLink" href="resources/book.html">Book outline ↗</a><button id="resetButton" class="quiet">Reset local changes</button><span id="saveStatus" class="hint">Original subject data</span></div>
+      <div class="nav-footer"><a id="sourceLink" href="resources/map.html">Subject map ↗</a><a id="bookLink" href="resources/book.html">Book outline ↗</a><button id="resetButton" class="quiet">Reset local changes</button><span id="saveStatus" class="hint">Original subject data</span></div>
     </aside>
     <main class="graph-area">
       <div class="graph-top"><div><span class="eyebrow" id="viewLabel">SUBJECT MAP</span><p id="viewSubtitle">Follow how mathematical ideas support one another.</p></div><div class="map-actions"><button id="arrangeButton" title="Restore automatic positions for the visible nodes">Arrange</button><button id="fitButton">Fit map <kbd>F</kbd></button></div></div>
@@ -50,6 +50,6 @@
   <div id="toast" role="status" hidden></div>
   <dialog id="editor"><form id="editForm"><div class="dialog-top"><div><span class="eyebrow">GROW THE GRAPH</span><h2 id="editorTitle"></h2></div><button type="button" id="closeEditor" aria-label="Close editor">×</button></div><div id="editorFields"></div><p id="editorError" class="error" role="alert"></p><div class="dialog-actions"><button type="button" id="cancelEditor">Cancel</button><button type="submit" class="primary">Save to this browser</button></div></form></dialog>
   <script src="graph-data.js"></script><script src="assets/explorer.js"></script>
-<footer class="research-footer"><p class="research-credit">Meta-Math research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</p></footer>
+<footer class="research-footer"><p class="research-credit">Mathverse research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</p></footer>
 </body>
 </html>

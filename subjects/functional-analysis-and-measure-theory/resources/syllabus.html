@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functional Analysis and Measure Theory · Mathverse</title>
+<style>:root{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f5f4ee;color:#233d39}*{box-sizing:border-box}body{margin:0}header{display:flex;gap:25px;justify-content:space-between;border-bottom:1px solid #d9e1d6;padding:25px max(25px,calc((100vw - 1000px)/2));font-size:12px}a{color:#176951}main{max-width:1000px;margin:50px auto;padding:0 25px 60px}.eyebrow{font-size:10px;letter-spacing:2px;color:#176951}h1{font:46px/1.1 Georgia,serif;margin:16px 0 20px}.intro{font-size:15px;line-height:1.85;max-width:750px;color:#687b73}.download{display:inline-block;margin:5px 0 32px;font-size:12px}details{background:#fcfcf8;border:1px solid #d9e1d6;border-radius:9px;margin:14px 0;padding:20px}summary{cursor:pointer;font:23px/1.3 Georgia,serif}details details summary{font-size:20px}p{line-height:1.9;font-size:13px;color:#687b73}h3{font-size:16px;margin-top:25px}h4{font-size:13px;margin-top:22px}.book-subsection{margin-left:20px;border-left:2px solid #dde6d7;padding-left:18px}a:focus-visible,summary:focus-visible{outline:2px solid #176951;outline-offset:5px}@media(max-width:600px){main{margin-top:30px;padding:0 18px 40px}h1{font-size:35px}details{padding:14px}summary{font-size:20px}header{padding:20px 18px}.book-subsection{margin-left:5px;padding-left:12px}}
+
+body{background:#f8faf6}header{flex-wrap:wrap}header:empty{display:none}
+h2,h3{font-family:Georgia,serif;font-weight:400}h2{font-size:27px;margin:1.7em 0 .5em}
+h3{font-size:21px}h4{font-size:17px}h5{font-size:15px}h6{font-size:14px;font-weight:400;margin:.55rem 0 .55rem 1.2rem}
+p,li,td,th{font-size:15px;color:#304d45;line-height:1.7}li{margin:.4em 0}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #d9e1d6;padding:12px;vertical-align:top}th{background:#eaf1e9}footer{border-top:1px solid #d9e1d6;margin-top:50px;padding-top:20px;color:#506962;font-size:13px}
+@media(max-width:640px){th,td{font-size:13px;overflow-wrap:anywhere;padding:8px 5px}h1{overflow-wrap:anywhere}}
+@media print{header{display:none}tr,li{break-inside:avoid}h2,h3,h4,h5{break-after:avoid}main{padding:0;margin:0}}</style></head>
+<body><header></header>
+<main><div class="eyebrow">MATHVERSE · GRADUATE SYLLABUS</div><h1>Functional Analysis and Measure Theory</h1>
+<h2 id="audience-and-prerequisites">Audience and prerequisites</h2>
+<p>Real analysis and linear algebra; students should be comfortable with metric spaces and proof-based arguments.</p>
+<h2 id="learning-outcomes">Learning outcomes</h2>
+<p>By the end of the course, a student should be able to</p>
+<ul>
+<li>state the central definitions and explain the role of their hypotheses;</li>
+<li>prove and apply the core theorems in the syllabus, identifying which results are imported;</li>
+<li>construct examples and counterexamples that test the scope of a claim;</li>
+<li>connect the subject to at least one neighboring area without treating an analogy as a proof.</li>
+</ul>
+<h2 id="chapter-sequence">Chapter sequence</h2>
+<ol type="1">
+<li><strong>Measures and measurable spaces.</strong> Sigma-algebras, measurable functions, outer measure, extension, and standard examples.</li>
+<li><strong>Lebesgue integration.</strong> Simple functions, construction of the integral, monotone and dominated convergence.</li>
+<li><strong>Product measures and differentiation.</strong> Tonelli/Fubini, product spaces, absolute continuity, Radon–Nikodym theorem, and differentiation of measures.</li>
+<li><strong>Lp spaces.</strong> Inequalities, completeness, duality, convergence, and examples on finite and infinite measure spaces.</li>
+<li><strong>Banach and Hilbert spaces.</strong> Completeness, orthogonality, projections, Riesz representation, and geometry of normed spaces.</li>
+<li><strong>Bounded operators.</strong> Operator norms, adjoints, inverse operators, and examples from sequence and function spaces.</li>
+<li><strong>Core functional-analytic theorems.</strong> Hahn–Banach, uniform boundedness, open mapping, closed graph, and precise hypotheses.</li>
+<li><strong>Weak topologies.</strong> Weak and weak-star convergence, compactness, reflexivity, and Banach–Alaoglu.</li>
+<li><strong>Compact operators and spectra.</strong> Compactness, spectral theory for compact operators, resolvents, and examples.</li>
+<li><strong>Hilbert-space spectral theory.</strong> Self-adjoint and normal operators; spectral theorem in the chosen course level of generality.</li>
+<li><strong>Distributions and duality.</strong> Test functions, distributions, weak derivatives, and bridges to Sobolev spaces and PDE.</li>
+<li><strong>Optional advanced modules.</strong> Banach algebras, operator algebras, ergodic theory, or locally convex spaces.</li>
+</ol>
+<h2 id="detailed-table-of-contents">Detailed Table of Contents</h2>
+<h3 id="part-i--foundations-and-core-language">Part I — Foundations and Core Language</h3>
+<h4 id="chapter-1-measure-spaces-and-construction">Chapter 1. Measure spaces and construction</h4>
+<h5 id="11-sigma-algebras-and-measures">1.1 Sigma-algebras and measures</h5>
+<h6 id="111-measurable-sets">1.1.1 Measurable sets</h6>
+<h6 id="112-measures-and-outer-measure">1.1.2 Measures and outer measure</h6>
+<h6 id="113-extension-theorem">1.1.3 Extension theorem</h6>
+<h5 id="12-measurable-functions">1.2 Measurable functions</h5>
+<h6 id="121-simple-functions">1.2.1 Simple functions</h6>
+<h6 id="122-limits-of-measurable-functions">1.2.2 Limits of measurable functions</h6>
+<h6 id="123-almost-everywhere-equivalence">1.2.3 Almost-everywhere equivalence</h6>
+<h4 id="chapter-2-lebesgue-integration">Chapter 2. Lebesgue integration</h4>
+<h5 id="21-integral-construction">2.1 Integral construction</h5>
+<h6 id="211-nonnegative-functions">2.1.1 Nonnegative functions</h6>
+<h6 id="212-simple-approximation">2.1.2 Simple approximation</h6>
+<h6 id="213-integrable-functions">2.1.3 Integrable functions</h6>
+<h5 id="22-convergence-theorems">2.2 Convergence theorems</h5>
+<h6 id="221-monotone-convergence">2.2.1 Monotone convergence</h6>
+<h6 id="222-fatou-lemma">2.2.2 Fatou lemma</h6>
+<h6 id="223-dominated-convergence">2.2.3 Dominated convergence</h6>
+<h4 id="chapter-3-product-measures-and-differentiation">Chapter 3. Product measures and differentiation</h4>
+<h5 id="31-product-integration">3.1 Product integration</h5>
+<h6 id="311-product-sigma-algebras">3.1.1 Product sigma-algebras</h6>
+<h6 id="312-tonelli-theorem">3.1.2 Tonelli theorem</h6>
+<h6 id="313-fubini-theorem">3.1.3 Fubini theorem</h6>
+<h5 id="32-differentiation-of-measures">3.2 Differentiation of measures</h5>
+<h6 id="321-absolute-continuity">3.2.1 Absolute continuity</h6>
+<h6 id="322-radonnikodym-theorem">3.2.2 Radon–Nikodym theorem</h6>
+<h6 id="323-lebesgue-differentiation">3.2.3 Lebesgue differentiation</h6>
+<h3 id="part-ii--central-theory-and-techniques">Part II — Central Theory and Techniques</h3>
+<h4 id="chapter-4-lp-spaces">Chapter 4. Lp spaces</h4>
+<h5 id="41-inequalities-and-structure">4.1 Inequalities and structure</h5>
+<h6 id="411-hölder-inequality">4.1.1 Hölder inequality</h6>
+<h6 id="412-minkowski-inequality">4.1.2 Minkowski inequality</h6>
+<h6 id="413-completeness">4.1.3 Completeness</h6>
+<h5 id="42-duality-and-approximation">4.2 Duality and approximation</h5>
+<h6 id="421-dual-spaces">4.2.1 Dual spaces</h6>
+<h6 id="422-dense-simple-functions">4.2.2 Dense simple functions</h6>
+<h6 id="423-convergence-in-lp">4.2.3 Convergence in Lp</h6>
+<h4 id="chapter-5-banach-and-hilbert-spaces">Chapter 5. Banach and Hilbert spaces</h4>
+<h5 id="51-normed-and-complete-spaces">5.1 Normed and complete spaces</h5>
+<h6 id="511-banach-spaces">5.1.1 Banach spaces</h6>
+<h6 id="512-bounded-operators">5.1.2 Bounded operators</h6>
+<h6 id="513-examples">5.1.3 Examples</h6>
+<h5 id="52-hilbert-geometry">5.2 Hilbert geometry</h5>
+<h6 id="521-orthogonality">5.2.1 Orthogonality</h6>
+<h6 id="522-projection-theorem">5.2.2 Projection theorem</h6>
+<h6 id="523-riesz-representation">5.2.3 Riesz representation</h6>
+<h4 id="chapter-6-linear-operators-and-core-theorems">Chapter 6. Linear operators and core theorems</h4>
+<h5 id="61-operator-theory">6.1 Operator theory</h5>
+<h6 id="611-operator-norms">6.1.1 Operator norms</h6>
+<h6 id="612-adjoints">6.1.2 Adjoints</h6>
+<h6 id="613-inverse-operators">6.1.3 Inverse operators</h6>
+<h5 id="62-fundamental-principles">6.2 Fundamental principles</h5>
+<h6 id="621-hahnbanach-theorem">6.2.1 Hahn–Banach theorem</h6>
+<h6 id="622-uniform-boundedness">6.2.2 Uniform boundedness</h6>
+<h6 id="623-open-mapping-and-closed-graph">6.2.3 Open mapping and closed graph</h6>
+<h4 id="chapter-7-weak-topologies-and-compactness">Chapter 7. Weak topologies and compactness</h4>
+<h5 id="71-weak-convergence">7.1 Weak convergence</h5>
+<h6 id="711-weak-and-weak-star-topologies">7.1.1 Weak and weak-star topologies</h6>
+<h6 id="712-nets-and-sequences">7.1.2 Nets and sequences</h6>
+<h6 id="713-examples">7.1.3 Examples</h6>
+<h5 id="72-compactness-principles">7.2 Compactness principles</h5>
+<h6 id="721-banachalaoglu">7.2.1 Banach–Alaoglu</h6>
+<h6 id="722-reflexivity">7.2.2 Reflexivity</h6>
+<h6 id="723-weak-compactness">7.2.3 Weak compactness</h6>
+<h4 id="chapter-8-compact-operators-and-spectral-theory">Chapter 8. Compact operators and spectral theory</h4>
+<h5 id="81-compactness">8.1 Compactness</h5>
+<h6 id="811-finite-rank-approximation">8.1.1 Finite-rank approximation</h6>
+<h6 id="812-compact-operators">8.1.2 Compact operators</h6>
+<h6 id="813-fredholm-alternatives">8.1.3 Fredholm alternatives</h6>
+<h5 id="82-spectral-theory">8.2 Spectral theory</h5>
+<h6 id="821-spectrum-and-resolvent">8.2.1 Spectrum and resolvent</h6>
+<h6 id="822-compact-self-adjoint-operators">8.2.2 Compact self-adjoint operators</h6>
+<h6 id="823-spectral-theorem">8.2.3 Spectral theorem</h6>
+<h3 id="part-iii--further-theory-and-applications">Part III — Further Theory and Applications</h3>
+<h4 id="chapter-9-distributions-and-weak-derivatives">Chapter 9. Distributions and weak derivatives</h4>
+<h5 id="91-test-functions">9.1 Test functions</h5>
+<h6 id="911-smooth-compact-support">9.1.1 Smooth compact support</h6>
+<h6 id="912-distributions">9.1.2 Distributions</h6>
+<h6 id="913-distributional-derivatives">9.1.3 Distributional derivatives</h6>
+<h5 id="92-function-space-bridges">9.2 Function-space bridges</h5>
+<h6 id="921-sobolev-spaces">9.2.1 Sobolev spaces</h6>
+<h6 id="922-weak-formulations">9.2.2 Weak formulations</h6>
+<h6 id="923-duality-in-pde">9.2.3 Duality in PDE</h6>
+<h4 id="chapter-10-advanced-topics-and-applications">Chapter 10. Advanced topics and applications</h4>
+<h5 id="101-banach-algebras">10.1 Banach algebras</h5>
+<h6 id="1011-spectrum-and-spectral-radius">10.1.1 Spectrum and spectral radius</h6>
+<h6 id="1012-gelfand-transform-overview">10.1.2 Gelfand transform overview</h6>
+<h5 id="102-selected-directions">10.2 Selected directions</h5>
+<h6 id="1021-operator-algebras">10.2.1 Operator algebras</h6>
+<h6 id="1022-ergodic-theory">10.2.2 Ergodic theory</h6>
+<h6 id="1023-locally-convex-spaces-or-vector-valued-integration">10.2.3 Locally convex spaces or vector-valued integration</h6>
+<h2 id="suggested-starting-references">Suggested starting references</h2>
+<ul>
+<li>Folland, Real Analysis</li>
+<li>Rudin, Functional Analysis</li>
+<li>Conway, A Course in Functional Analysis</li>
+</ul>
+
+<footer>Mathverse research, development, and documentation by Super-learning Lab, <a href="https://mindversecomputing.com">Mindverse Computing</a> LLC.</footer>
+</main></body></html>
